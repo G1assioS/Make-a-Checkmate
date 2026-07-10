@@ -101,7 +101,7 @@ function cheat(source, target, move) {
             Swal.fire({
                 icon: 'error',
                 title: 'Failed....',
-                text: 'The cheating bishop killed your king!',
+                text: 'The bishop killed your king!',
                 background: '#1e293b',
                 color: '#f8fafc',
                 confirmButtonColor: '#ef4444'
